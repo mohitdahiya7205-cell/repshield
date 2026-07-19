@@ -1,0 +1,89 @@
+:root {
+  --ink: #0A0D13;
+  --panel: #12161F;
+  --panel-raised: #171C27;
+  --sidebar: #0D1119;
+  --hairline: #232938;
+  --gold: #C9A544;
+  --gold-dim: #8A7638;
+  --emerald: #2E9E73;
+  --garnet: #A8483D;
+  --text: #E9E9E4;
+  --text-muted: #85879A;
+}
+
+body {
+  background: var(--ink);
+  color: var(--text);
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.shell {
+  display: flex;
+  min-height: 100vh;
+  max-width: 480px;
+  margin: 0 auto;
+  border-left: 1px solid var(--hairline);
+  border-right: 1px solid var(--hairline);
+}
+
+.rail {
+  width: 60px;
+  background: var(--sidebar);
+  border-right: 1px solid var(--hairline);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 0;
+  flex-shrink: 0;
+}
+
+.rail-brand {
+  font-size: 22px;
+  margin-bottom: 22px;
+  color: var(--gold);
+}
+
+.rail-item {
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.rail-item.active {
+  background: rgba(201, 165, 68, 0.12);
+  color: var(--gold);
+}
+
+.main {
+  flex: 1;
+  padding: 18px 16px 40px;
+}
+
+.page-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
